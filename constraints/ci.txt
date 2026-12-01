@@ -7,7 +7,7 @@
 # supported Python/platform instead of treating this file as that lock.
 
 # Build backend / build frontend used by isolated package builds.
-setuptools==83.0.0
+setuptools==84.2.1
 wheel==0.48.0
 build==1.6.0
 
